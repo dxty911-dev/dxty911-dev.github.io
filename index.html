@@ -1152,43 +1152,44 @@ body{overflow-x:clip}
   .calculator .calc-result b{font-size:clamp(30px,8vw,40px)}
   .calculator .calc-verdict{padding:17px 20px;font-size:16px}
 }
-/* V16：算账器整体收紧一号，手机上一屏基本看全（标题+三滑杆+结果+结论） */
-.calculator{padding:24px 24px 22px;border-radius:24px}
-.calculator h3{font-size:21px;line-height:1.35}
+/* V16：算账器疏密适中——上一版压得太紧显得挤，现把内边距/组距/行高适度放松，仍大致一屏看全 */
+.calculator{padding:30px 28px 28px;border-radius:24px}
+.calculator h3{font-size:21px;line-height:1.42}
 .calculator h3:before{margin-right:8px;font-size:14px;vertical-align:2px}
-.calculator .calc-sub{margin:6px 0 2px;font-size:13px;line-height:1.65}
-.calculator .calc-field{margin:14px 0}
-.calculator .calc-field:first-of-type{margin-top:14px}
-.calculator .calc-field label{margin-bottom:2px;font-size:14px}
-.calculator .calc-value{padding:2px 13px;font-size:12px}
-.calculator .calc-value input{width:64px;min-height:30px;font-size:21px}
-.calculator .calc-field input[type="range"]{height:30px;min-height:30px}
+.calculator .calc-sub{margin:9px 0 4px;font-size:13px;line-height:1.75}
+.calculator .calc-field{margin:19px 0}
+.calculator .calc-field:first-of-type{margin-top:19px}
+.calculator .calc-field label{margin-bottom:6px;font-size:14px}
+.calculator .calc-value{padding:3px 14px;font-size:12px}
+.calculator .calc-value input{width:64px;min-height:32px;font-size:21px}
+.calculator .calc-field input[type="range"]{height:34px;min-height:34px}
 .calculator .calc-field input[type="range"]::-webkit-slider-thumb{width:24px;height:24px;margin-top:-10px}
 .calculator .calc-field input[type="range"]::-moz-range-thumb{width:20px;height:20px}
-.calculator .calc-hint{font-size:12px;line-height:1.5}
-.calculator .calc-results{gap:10px;margin-top:16px}
-.calculator .calc-result,.calculator .calc-result.main{padding:13px 10px 11px;border-radius:16px}
+.calculator .calc-hint{margin-top:2px;font-size:12px;line-height:1.6}
+.calculator .calc-results{gap:12px;margin-top:22px}
+.calculator .calc-result,.calculator .calc-result.main{padding:17px 12px 15px;border-radius:16px}
 .calculator .calc-result b,.calculator .calc-result.main b{font-size:clamp(24px,6.5vw,32px);line-height:1.12}
 .calculator .calc-result b .calc-unit{font-size:12.5px}
-.calculator .calc-result small{margin-top:4px;font-size:12px;line-height:1.45}
-.calculator .calc-result span,.calculator .calc-result.main span{font-size:11.5px;line-height:1.45}
-.calculator .calc-verdict{margin-top:12px;padding:12px 16px;border-radius:14px;font-size:15px;line-height:1.6}
+.calculator .calc-result small{margin-top:6px;font-size:12px;line-height:1.55}
+.calculator .calc-result span,.calculator .calc-result.main span{font-size:11.5px;line-height:1.55}
+.calculator .calc-verdict{margin-top:16px;padding:15px 18px;border-radius:14px;font-size:15px;line-height:1.7}
 @media (max-width:560px){
-  .calculator{padding:19px 17px 18px;border-radius:22px}
+  .calculator{padding:24px 20px 22px;border-radius:22px}
   .calculator h3{font-size:19px}
-  .calculator .calc-sub{margin:5px 0 0;font-size:12.5px;line-height:1.6}
-  .calculator .calc-field{margin:11px 0}
-  .calculator .calc-field:first-of-type{margin-top:11px}
-  .calculator .calc-field label{margin-bottom:1px;font-size:13.5px}
-  .calculator .calc-value{padding:1px 12px}
-  .calculator .calc-value input{width:60px;min-height:28px;font-size:20px}
-  .calculator .calc-hint{font-size:11.5px}
-  .calculator .calc-results{gap:8px;margin-top:13px}
-  .calculator .calc-result,.calculator .calc-result.main{padding:11px 8px 9px}
-  .calculator .calc-result b,.calculator .calc-result.main b{font-size:clamp(23px,6.8vw,28px)}
-  .calculator .calc-result small{margin-top:3px;font-size:11.5px;line-height:1.4}
-  .calculator .calc-result span,.calculator .calc-result.main span{font-size:11px;line-height:1.4}
-  .calculator .calc-verdict{margin-top:10px;padding:11px 13px;font-size:14.5px;line-height:1.55}
+  .calculator .calc-sub{margin:8px 0 2px;font-size:12.5px;line-height:1.72}
+  .calculator .calc-field{margin:16px 0}
+  .calculator .calc-field:first-of-type{margin-top:16px}
+  .calculator .calc-field label{margin-bottom:4px;font-size:13.5px}
+  .calculator .calc-value{padding:2px 13px}
+  .calculator .calc-value input{width:60px;min-height:30px;font-size:20px}
+  .calculator .calc-field input[type="range"]{height:32px;min-height:32px}
+  .calculator .calc-hint{margin-top:2px;font-size:11.5px;line-height:1.6}
+  .calculator .calc-results{gap:10px;margin-top:18px}
+  .calculator .calc-result,.calculator .calc-result.main{padding:14px 10px 12px}
+  .calculator .calc-result b{font-size:clamp(23px,6.8vw,28px)}
+  .calculator .calc-result small{margin-top:5px;font-size:11.5px;line-height:1.5}
+  .calculator .calc-result span,.calculator .calc-result.main span{font-size:11px;line-height:1.5}
+  .calculator .calc-verdict{margin-top:14px;padding:13px 15px;font-size:14.5px;line-height:1.65}
 }
 
 /* V14：顶部改成「一封信」结构，背景与视觉语言沿用本页 */
@@ -1678,7 +1679,7 @@ body{overflow-x:clip}
       </article>
     </div>
 
-    <details class="fold" open>
+    <details class="fold">
       <summary><span><span class="fold-title">完整讲解</span><span class="fold-hint">问题出在哪 · 为什么家长来问课 · 为什么我能保障你设计出来</span></span></summary>
       <div class="fold-body deep">
         <div class="deep-part">
@@ -1824,7 +1825,7 @@ body{overflow-x:clip}
       </article>
     </div>
 
-    <details class="fold" open>
+    <details class="fold">
       <summary><span><span class="fold-title">完整讲解：为什么你天天拍视频，还是缺客户？</span><span class="fold-hint">推荐流量的内幕 · 商业周期 · 搜索与投流两条路</span></span></summary>
       <div class="fold-body deep">
         <div class="deep-part">
@@ -2015,7 +2016,7 @@ body{overflow-x:clip}
       <small>就地算账</small>
       <h3>“我的学费不高，投流算得过账吗？”</h3>
       <p>先别猜。只看一个比例：招一个学生收多少钱，除以买来这个学生的投流费</p>
-      <details class="fold" open>
+      <details class="fold">
         <summary>完整回答</summary>
         <div class="fold-body">
           <p>假设一个学生一期收 3000 元，单个家长咨询成本 50 元，10 个咨询成交 1 个，那么<span class="mk-hl">招一个学生的投流费是 500 元</span>。这笔账划算</p>
@@ -2081,7 +2082,7 @@ body{overflow-x:clip}
       </div>
     </div>
 
-    <details class="fold" open>
+    <details class="fold">
       <summary>风控细节：预算、小城市、资质和私教怎么带投</summary>
       <div class="fold-body">
         <p><strong><span class="mk-u">预算从小额测试开始</span>。</strong>测试只有一个目的：算清你的学科、你的城市，单个家长咨询到底多少钱。账算得过来再放大；算不过来，停下来改内容和关键词，不硬烧</p>
@@ -2215,7 +2216,7 @@ body{overflow-x:clip}
 <div class="g4-result-slot"><b>学员结果 02 · 待填</b><ul><li>独立老师 · 什么学科</li><li>启动前情况</li><li>做了多久</li><li>带来了什么咨询</li><li>结果截图（打码）</li></ul></div>
 </div>
 </div>
-<details class="fold" open>
+<details class="fold">
 <summary><span><span class="fold-title">完整讲解</span><span class="fold-hint">为什么我敢说，找我学私教，多数老师学完都能拿到结果？</span></span></summary>
 <div class="fold-body deep">
 <div class="deep-part">
@@ -2364,7 +2365,7 @@ body{overflow-x:clip}
 </li>
 </ol>
 
-<details class="fold" open>
+<details class="fold">
 <summary><span><span class="fold-title">完整讲解</span><span class="fold-hint">为什么别人做短视频要熬3～6个月，我的私教5～7天就能看到效果？</span></span></summary>
 <div class="fold-body deep">
 <div class="deep-part">
